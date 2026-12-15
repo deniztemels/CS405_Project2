@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>CS405 Space Racer</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app"></div>
+
+  <div id="hud" class="hidden">
+    <div>Lives: <span id="hud-lives"></span></div>
+    <div>Score: <span id="hud-score"></span></div>
+    <div>Planet: <span id="hud-dist"></span> m</div>
+    <div>Speed: <span id="hud-speed"></span> m/s</div>
+  </div>
+
+  <div id="banner"></div>
+
+  <div id="screen-start" class="screen">
+    <h1>Space Racer</h1>
+    <p>Reach the planet and blast asteroids along the way. You have 3 lives.</p>
+    <p>
+      Arrow keys: steer<br />
+      W / S: speed up / slow down<br />
+      Space: shoot<br />
+      C: toggle chase / cockpit camera<br />
+      P: pause<br />
+      G: god mode (drag mouse to look, WASD move, Q/E down/up, Shift boost)<br />
+      R: restart
+    </p>
+    <p>Press Enter to start</p>
+    <p id="loading">Loading...</p>
+  </div>
+
+  <div id="screen-end" class="screen hidden">
+    <h1 id="end-title"></h1>
+    <p id="end-text"></p>
+    <p>Press R to play again</p>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

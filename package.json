@@ -1,0 +1,17 @@
+{
+  "name": "cs405-project2",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "textures": "bash tools/get_textures.sh"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}
